@@ -1,0 +1,10 @@
+# Compiled binaries and build artifacts
+integrity_verifier
+build/
+*.o
+*.out
+
+# Generated demo/test data
+test_dataset/
+test_dir/
+manifest.sha256
